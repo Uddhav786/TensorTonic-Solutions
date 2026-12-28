@@ -21,6 +21,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 
 | Problem | Description |
 |---|---|
+| [Evaluate a Dense Layer](https://www.tensortonic.com/problems/autograd-l07-dense-layer-forward?utm_source=github&utm_medium=community&utm_campaign=solutions) | Evaluate a PyTorch layer of independent scalar neurons sharing one input vector, with optional elementwise tanh. |
 | [Implement GELU Activation (Gaussian Error Linear Unit)](https://www.tensortonic.com/problems/gelu?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the exact Gaussian Error Linear Unit activation element-wise with the erf function, with the formula and tests in the browser. |
 | [Functional Array Update](https://www.tensortonic.com/problems/jax-l01-functional-array-update?utm_source=github&utm_medium=community&utm_campaign=solutions) | Build a weighted histogram in JAX with indexed updates that return new arrays, so repeated bins accumulate and out-of-range indices are ignored under jit. |
 | [Implement Leaky ReLU (with α)](https://www.tensortonic.com/problems/leaky-relu?utm_source=github&utm_medium=community&utm_campaign=solutions) | Apply Leaky ReLU element-wise with a configurable negative slope while retaining positive inputs. |
