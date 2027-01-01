@@ -33,6 +33,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Implement Matrix Normalization](https://www.tensortonic.com/problems/matrix-normalization?utm_source=github&utm_medium=community&utm_campaign=solutions) | Normalize a NumPy matrix using the specified axis and norm while safely handling zero-magnitude slices. |
 | [Implement ReLU Activation](https://www.tensortonic.com/problems/relu-activation?utm_source=github&utm_medium=community&utm_campaign=solutions) | Apply the ReLU activation element-wise by replacing negative values with zero and preserving nonnegative inputs. |
 | [Implement Sigmoid in NumPy](https://www.tensortonic.com/problems/sigmoid-numpy?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. |
+| [Per-Class Sensitivity and Precision](https://www.tensortonic.com/projects/ecg-heartbeat/ecg-class-metrics?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/uddhavgilda786?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
